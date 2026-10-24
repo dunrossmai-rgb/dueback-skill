@@ -9,8 +9,8 @@ Outcome-based bill negotiation for your users. You detect the opportunity; Dueba
 
 ## Pricing
 - **Free to try.** No verified savings = $0, always.
-- **Standard:** 20% of verified first-year recurring savings / 10% one-offs. Caps: $200 everyday / $1,000 big-ticket.
-- **ALPHA:** Use code `LAUNCH20`; first 20 redemptions are completely free ($0 fee).
+- **Standard:** 15% of verified first-year recurring savings / 10% one-offs. Caps: $200 everyday / $1,000 big-ticket.
+- **Founding beta:** the first 20 cases pay 10% recurring / 5% one-off, capped at $100 everyday / $500 big-ticket.
 
 ## Installation
 Copy this directory into your agent's skills folder, or reference it directly. See `SKILL.md` for the full workflow.
@@ -21,7 +21,7 @@ Copy this directory into your agent's skills folder, or reference it directly. S
 - `POST /v1/cases` — create negotiation case (Bearer API key required)
 - `GET /v1/cases/{id}` — check case status
 
-Get an alpha API key at https://dueback.co or support@dueback.co.
+Get an API key at https://dueback.co or support@dueback.co.
 
 ## License
 MIT — see LICENSE.
