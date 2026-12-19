@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  copy-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Banned positioning terms
+        run: |
+          if grep -inE 'specialist|professional negotiator|on behalf|autopilot' SKILL.md README.md; then
+            echo '::error::Banned positioning term found (see Dueback messaging bank)'
+            exit 1
+          fi
+
+      - name: Stale pricing claims
+        run: |
+          if grep -inE '20% (of|fee)|20%/10%' SKILL.md README.md; then
+            echo '::error::Stale 20%/10% pricing claim found (current: 15% recurring / 10% one-off)'
+            exit 1
+          fi
